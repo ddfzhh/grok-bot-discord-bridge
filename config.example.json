@@ -1,0 +1,15 @@
+{
+  "guildId": "000000000000000000",
+  "webhookUrl": "https://example.com/your/webhook",
+  "tokenFile": "secrets/discord-token.dpapi",
+  "webhookSecretFile": "secrets/webhook-secret.dpapi",
+  "nodePath": "node",
+  "reactionEmoji": "👀",
+  "failureEmoji": "⚠️",
+  "rateLimitPerMinute": 10,
+  "contextMessages": 10,
+  "contextCharsPerMessage": 1500,
+  "typingMaxMs": 300000,
+  "threadContextMessages": 1000,
+  "threadContextChars": 400000
+}

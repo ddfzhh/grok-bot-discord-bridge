@@ -1,0 +1,12 @@
+.env
+config.json
+secrets/
+*.dpapi
+*.dpapi.bak-*
+logs/
+*.log
+*.log.*
+bridge.lock
+node_modules/
+*.bak*
+poster/allowlist.json
